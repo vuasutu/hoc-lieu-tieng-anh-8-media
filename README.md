@@ -8,3 +8,5 @@ Kho chứa ảnh minh họa và file âm thanh dùng trong các file Excel nhậ
 Link trực tiếp: `https://raw.githubusercontent.com/vuasutu/hoc-lieu-tieng-anh-8-media/main/<đường dẫn>`
 
 Ảnh dựng từ bộ emoji Noto Color Emoji (Google, giấy phép Apache 2.0 / SIL OFL).
+
+- `oto-bai-1/` – ảnh câu hỏi trắc nghiệm Bài 1 mô đun Cơ cấu trục khuỷu – thanh truyền (ảnh 3D và hình giáo trình)
