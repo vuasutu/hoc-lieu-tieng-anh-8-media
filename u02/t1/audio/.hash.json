@@ -1,4 +1,18 @@
 {
  "track-07-getting-started": "525953b7ca-k",
- "dk-l1-jack-vy": "f2d8f74b5a-k"
+ "dk-l1-jack-vy": "f2d8f74b5a-k",
+ "fcb-harvest-time": "c1daec55b3-k",
+ "fcb-paddy-field": "8eff9df434-k",
+ "fcb-combine-harvester": "129b8cf2c3-k",
+ "fcb-herd": "7e022bfdd4-k",
+ "fcb-load": "bca768ef94-k",
+ "fcb-unload": "684aa2fa26-k",
+ "fcb-dry-rice": "90276411c9-k",
+ "fcb-plough-a-field": "ba6adfba8f-k",
+ "fcb-milk-cows": "5f4b44cb0c-k",
+ "fcb-feed-pigs": "5d03f4e692-k",
+ "fcb-catch-fish": "a2cdda6292-k",
+ "fcb-fly-kites": "3f428e39ef-k",
+ "fcb-quiz-1": "b31afc540f-k",
+ "fcb-quiz-2": "4277a97d48-k"
 }
